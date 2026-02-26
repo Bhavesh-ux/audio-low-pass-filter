@@ -52,4 +52,9 @@ plt.plot(data[:1000], label="Original")
 plt.plot(filtered_data[:1000], label="Filtered")
 plt.legend()
 plt.title("Signal Comparison")
-plt.show()
+plt.xlabel("Samples")
+plt.ylabel("Amplitude")
+
+# ===== plot Graph save =======
+plt.savefig("graph.png")
+print("Graph saved in graph.png")
